@@ -1,0 +1,12 @@
+{
+  "name": "synthobs-model7-xray-expedition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Model 7 X-Ray Expedition · FractiSI application companion · no ENGINE_SHELF pin",
+  "scripts": {
+    "research": "node research/synthobs-model7-xray-expedition/scripts/run_empirical_pipeline.mjs",
+    "test": "node research/synthobs-model7-xray-expedition/scripts/run_empirical_pipeline.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
